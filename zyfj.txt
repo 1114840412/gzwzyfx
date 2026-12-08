@@ -19,7 +19,6 @@ function main(config) {
       "include-all": true,
       proxies: [
         "自动选择",
-        "负载散列",
         "家宽自动",
         "中国自动",
         "新日自动",
@@ -140,12 +139,12 @@ function main(config) {
     },
     {
       name: "电报飞机",
-      type: "load-balance",
-      strategy: "consistent-hashing",
+      type: "url-test",
       "include-all": true,
       filter: filterTelegram,
       url: "http://www.gstatic.com/generate_204",
       interval: 1800,
+      tolerance: 300,
       timeout: 5000,
       lazy: true,
       "empty-fallback": "REJECT",
