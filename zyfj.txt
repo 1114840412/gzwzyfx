@@ -377,6 +377,7 @@ function main(config) {
     "DOMAIN-SUFFIX,dola.ai,豆包国际",
     "DOMAIN-SUFFIX,cici-ai.com,豆包国际",
     "DOMAIN-SUFFIX,ciciapp.com,豆包国际",
+    "DOMAIN-SUFFIX,muse.ai,人工智能",
     "DOMAIN-KEYWORD,dola,豆包国际",
     "DOMAIN-KEYWORD,cici,豆包国际",
     "RULE-SET,Tracking,广告拦截",
