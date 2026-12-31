@@ -139,7 +139,8 @@ function main(config) {
     },
     {
       name: "电报飞机",
-      type: "url-test",
+      type: "load-balance",
+      strategy: "consistent-hashing",
       "include-all": true,
       filter: filterTelegram,
       url: "http://www.gstatic.com/generate_204",
