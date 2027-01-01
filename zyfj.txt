@@ -18,6 +18,7 @@ function main(config) {
       type: "select",
       "include-all": true,
       proxies: [
+        "负载散列",
         "自动选择",
         "家宽自动",
         "中国自动",
